@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Pip and the Moon Door — a point and click game</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  html, body { margin: 0; padding: 0; background: #141021; height: 100%; }
+  body { display: flex; align-items: center; justify-content: center; font-family: Georgia, 'Times New Roman', serif; }
+  #wrap { width: min(960px, 100vw); }
+  canvas { display: block; width: 100%; height: auto; cursor: default; border-radius: 6px;
+           box-shadow: 0 0 60px rgba(90, 70, 180, .35); }
+  #hint { color: #b9a8e8; text-align: center; font-size: 13px; padding: 8px 12px 0; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="960" height="600"></canvas>
+  <div id="hint">Click the glowing things. Tab cycles hotspots, Enter uses them, 1 / 2 pick an inventory item, R restarts, M mutes.</div>
+</div>
+<script src="game.js"></script>
+</body>
+</html>
